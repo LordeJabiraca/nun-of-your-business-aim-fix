@@ -6,6 +6,12 @@ from the point you were already looking at. With this mod the point
 you aim at stays where it was, standing or crouching, entering or
 leaving aim.
 
+## Video
+
+[![Aim Fix mod showcase](https://img.youtube.com/vi/6cnng1U3vQE/maxresdefault.jpg)](https://www.youtube.com/watch?v=6cnng1U3vQE)
+
+Watch the mod in action: https://www.youtube.com/watch?v=6cnng1U3vQE
+
 ## Features
 
 - **No aim jump** (always on)
